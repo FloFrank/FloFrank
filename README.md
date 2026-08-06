@@ -1,6 +1,6 @@
 - 👋 Hi, I'm @FloFrank
-- 👀 I'm interested in GIS and Python
-- 🌱 I'm currently learning PostGIS, Python, Java and C
+- 👀 I'm interested in GIS, Python mobility&transportation
+- 🌱 I'm currently learning Java and C
 - 💞️ I'm looking to collaborate on GIS-projects and spatial analysis
 - 📫 How to reach me: flo.frank@gmx.at
 - 😄 Pronouns: he/him
